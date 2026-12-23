@@ -604,6 +604,26 @@
 										<Event name="OnChange">ДатаПриИзменении</Event>
 									</Events>
 								</InputField>
+								<InputField name="_СостояниеДоставки" id="3320" DisplayImportance="VeryHigh">
+									<DataPath>Объект._СостояниеДоставки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Доставка</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>20</MaxWidth>
+									<Wrap>false</Wrap>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус доставки</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="_СостояниеДоставкиКонтекстноеМеню" id="3321"/>
+									<ExtendedTooltip name="_СостояниеДоставкиРасширеннаяПодсказка" id="3322"/>
+								</InputField>
 							</ChildItems>
 						</UsualGroup>
 						<InputField name="ВидОперации" id="1629" DisplayImportance="VeryHigh">
