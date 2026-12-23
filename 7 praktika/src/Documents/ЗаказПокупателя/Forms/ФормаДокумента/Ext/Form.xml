@@ -604,6 +604,19 @@
 										<Event name="OnChange">ДатаПриИзменении</Event>
 									</Events>
 								</InputField>
+								<CheckBoxField name="_СрочныйЗаказ" id="3310" DisplayImportance="VeryHigh">
+									<DataPath>Объект._СрочныйЗаказ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Срочный</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="_СрочныйЗаказКонтекстноеМеню" id="3311"/>
+									<ExtendedTooltip name="_СрочныйЗаказРасширеннаяПодсказка" id="3312"/>
+								</CheckBoxField>
 								<InputField name="_СостояниеДоставки" id="3320" DisplayImportance="VeryHigh">
 									<DataPath>Объект._СостояниеДоставки</DataPath>
 									<Title>
